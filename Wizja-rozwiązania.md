@@ -15,7 +15,15 @@ Agentami w systemie będą:
   - światła dostosowują się do sytuacji na skrzyżowaniu
   - daje preferencje samochodom, które czekały dłużej i kolumnom samochodów
 
-W systemie wykorzystamy model ruchu Nagela-Shreckenberga, głównie w celu symulacji powstawania korków.
+W systemie wykorzystamy model ruchu Nagela-Shreckenberga, głównie w celu symulacji powstawania korków, natomiast algorytm SOTL do strategii zmiany swiateł. Strategia zmiany świateł będzie też wykorzystywać agentów będących sensorami na skrzyżowaniu, wykrywającymi np. zakleszczenie i będzie szybciej zmieniała światło dla samochodu powodującego zakleszczenie.
 
 
 ##Technologia
+Brane przez nas pod uwagę frameworki wieloagentowe, to do tej pory:
+* JADE - framework do tworzenia systemów wieloagentowych w Javie. Dostarcza
+ - śrowodiska wykonynywania agentów
+ - biblioteki do tworzenia agentów używając dziedziczenia
+ - zestaw narzędzi graficznych do monitorowania i zarzadzania platforma z agentami
+* FLUXY - lekki framework napisany w Pythonie
+ - abstrahuje od warstwy komunikacji
+ - bazuje na modelu AGR (Agent/Group/Role) - agenci są pogrupowani i odgrywają role
