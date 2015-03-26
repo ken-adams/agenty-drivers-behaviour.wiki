@@ -11,7 +11,9 @@ Agentami w systemie będą:
 * model Nagela-Schreckenberga - teoretyczny model symulacji ruchu drogowego
   - wyjaśnia w jaki sposób powstają korki, bez wpływu zewnętrznych czynników, a jedynie w wyniku zatłoczenia na drodze
   - model minimalistyczny
-* SOTL - Self-Organising Traffic Lights
+* algorytm SOTL - Self-Organising Traffic Lights
+  - światła dostosowują się do sytuacji na skrzyżowaniu
+  - daje preferencje samochodom, które czekały dłużej i kolumnom samochodów
 
 W systemie wykorzystamy model ruchu Nagela-Shreckenberga, głównie w celu symulacji powstawania korków.
 
