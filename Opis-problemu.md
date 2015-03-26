@@ -1,5 +1,4 @@
-##Opis problemu
-
+##Wstęp
 System ma za zadanie, działając w środowisku wieloagentowym, modelować zachowanie kierowców na skrzyżowaniu w celu optymalizacji organizacji ruchu na skrzyżowaniach z sygnalizacją świetlną. 
 
 ##Wymagania
@@ -9,5 +8,5 @@ Podczas projektowania agentów reprezentujacych kierowców, należy wziąć pod 
 W celu optymalizacji należy zaimplementować strategie rozładowywania korków i rozwiązywania zakleszczeń na skrzyżowaniu. Mają za nie odpowiadać agenty reprezentujące sygnalizatory i sensory znajdujące się na skrzyżowaniu, reagujące inteligentnie na zaistaniałe sytuacje, np. poprzez zmianę długości lub częstotliwości zmiany świateł.
 Należy też zaimplementować strategie zachowania kierowców optymalizujące płynność ruchu.
 
-#Algorytmy
+##Algorytmy
 Przy wyborze algorytmów i strategii należy rozpatrzyć istniejace modele ruchu i algorytmy, takie jak algorytm SOTL i model ruchu Nagela–Schreckenberga.
