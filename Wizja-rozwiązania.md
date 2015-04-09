@@ -4,9 +4,9 @@ W tym dokumencie są przedstawione założenia na temat systemu, które mają na
 ##Agenty
 Agentami w systemie będą:
 * kierowcy (samochody) - agenci reprezentujący samochody na skrzyżowaniu będą poruszali się drogą, wybierali pas, na którym wjadą na skrzyżowanie i wykonywali manewry na skrzyżowaniu. Będą mieli atrybuty decydujące o ich prawdopodobnym zachowaniu w rożnych sytuacjach:
-+ agresja - prawdopodobieństwo wjechania za sygnalizator na czerwonym świetle
-+ zmęczenie/opieszałość - prawdobodobieństwa zwalniania/zatrzymywania się
-+ gabaryty pojazdu - wpływ na zajmowaną przestrzeń, a więc na zagęszczenie na drodze
+  + agresja - prawdopodobieństwo wjechania za sygnalizator na czerwonym świetle
+  + zmęczenie/opieszałość - prawdobodobieństwo zwalniania/zatrzymywania się
+  + gabaryty pojazdu - wpływ na zajmowaną przestrzeń, a więc na zagęszczenie na drodze
 * sygnalizatory - agenci reprezentujący sygnalizatory będą cyklicznie zmieniały światła. Będą się komunikowały z sensorami wykrywającymi np. zakleszczenie lub zwiększony ruch i będą podejmowały decyzję o zmianie strategii zmiany świateł
 * sensory na skrzyżowaniach - agenci reprezentujący sensory będą badały zagęszczenie na drodze i informowały o nim sygnalizatory. Będą też wykrywały zakleszczenia na skrzyżowaniu i zmiany warunków atmosferycznych.
 ##Modele ruchu i strategie
