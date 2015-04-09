@@ -9,6 +9,7 @@ Agentami w systemie będą:
   + gabaryty pojazdu - wpływ na zajmowaną przestrzeń, a więc na zagęszczenie na drodze
 * sygnalizatory - agenci reprezentujący sygnalizatory będą cyklicznie zmieniały światła. Będą się komunikowały z sensorami wykrywającymi np. zakleszczenie lub zwiększony ruch i będą podejmowały decyzję o zmianie strategii zmiany świateł
 * sensory na skrzyżowaniach - agenci reprezentujący sensory będą badały zagęszczenie na drodze i informowały o nim sygnalizatory. Będą też wykrywały zakleszczenia na skrzyżowaniu i zmiany warunków atmosferycznych.
+
 ##Modele ruchu i strategie
 * model Nagela-Schreckenberga - teoretyczny model symulacji ruchu drogowego
   - wyjaśnia w jaki sposób powstają korki, bez wpływu zewnętrznych czynników, a jedynie w wyniku zatłoczenia na drodze
