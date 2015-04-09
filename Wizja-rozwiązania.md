@@ -27,3 +27,5 @@ Brane przez nas pod uwagę frameworki wieloagentowe, to do tej pory:
 * FLUXY - lekki framework napisany w Pythonie
  - abstrahuje od warstwy komunikacji
  - bazuje na modelu AGR (Agent/Group/Role) - agenci są pogrupowani i odgrywają role
+
+Po zapoznaniu się z możliwościami dostępnych frameworków wieloagentowych i wzięciu pod uwagę wymagań projektowych, zdecydowaliśmy stworzyć własne środowisko wieloagentowe bazujące na obiektach w języku Java, bez użycia żadnych dodatkowych frameworków.
