@@ -6,3 +6,4 @@ Nagel-Schreckenberg model
 4. http://www.thp.uni-koeln.de/~as/Mypage/simulation.html Symulacja
 5. http://arxiv.org/pdf/1104.2829.pdf Algorytm SOTL
 6. http://arxiv.org/ftp/arxiv/papers/1406/1406.1128.pdf System
+7. http://journals.bg.agh.edu.pl/AUTOMATYKA/2009-03/Auto43.pdf
