@@ -18,7 +18,10 @@ Agentami w systemie będą:
   - światła dostosowują się do sytuacji na skrzyżowaniu
   - daje preferencje samochodom, które czekały dłużej i kolumnom samochodów
 
-W systemie wykorzystamy model ruchu Nagela-Shreckenberga, głównie w celu symulacji powstawania korków, natomiast algorytm SOTL do strategii zmiany swiateł. Strategia zmiany świateł będzie też wykorzystywać agentów będących sensorami na skrzyżowaniu, wykrywającymi np. zakleszczenie i będzie szybciej zmieniała światło dla samochodu powodującego zakleszczenie.
+W systemie wykorzystamy model ruchu Nagla-Shreckenberga, głównie w celu symulacji powstawania korków, natomiast algorytm SOTL do strategii zmiany swiateł. 
+Model Nagla-Schreckenberga będzie rozszerzony o atrybuty kierowcy, takie jak zmęcznenie, wpływające na prawdopodobieństwo zwolnienia bez powodu lub zatrzymania się. 
+Algorytm SOTL będzie rozszerzony przez atrybuty takie jak agresja, które będą wpływały na prawdopodobieństwo wjechania na skrzyżowanie bez możliwości zjechania z niego. 
+Strategia zmiany świateł będzie też wykorzystywać agentów będących sensorami na skrzyżowaniu, wykrywającymi np. zakleszczenie i będzie szybciej zmieniała światło dla samochodu powodującego zakleszczenie.
 
 
 ##Technologia
@@ -32,3 +35,6 @@ Brane przez nas pod uwagę frameworki wieloagentowe, to do tej pory:
  - bazuje na modelu AGR (Agent/Group/Role) - agenci są pogrupowani i odgrywają role
 
 Po zapoznaniu się z możliwościami dostępnych frameworków wieloagentowych i wzięciu pod uwagę wymagań projektowych, zdecydowaliśmy stworzyć własne środowisko wieloagentowe bazujące na obiektach w języku Java, bez użycia żadnych dodatkowych frameworków.
+
+##Symulacja
+Symulacja będzie się odbywać na skrzyżowaniu dwóch dróg jednopasmowych.
