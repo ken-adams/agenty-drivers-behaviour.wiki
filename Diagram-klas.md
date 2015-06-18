@@ -1,1 +1,0 @@
-![](http://student.agh.edu.pl/~solinski/pl.edu.agh.agenty.project6.traffic.jpg)
